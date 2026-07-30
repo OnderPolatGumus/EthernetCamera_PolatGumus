@@ -1,0 +1,16 @@
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\bin\Debug\net10.0-windows\EthernetCameraClient.deps.json
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\bin\Debug\net10.0-windows\EthernetCameraClient.runtimeconfig.json
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\bin\Debug\net10.0-windows\EthernetCameraClient.dll
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\bin\Debug\net10.0-windows\EthernetCameraClient.pdb
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\obj\Debug\net10.0-windows\EthernetCameraClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\obj\Debug\net10.0-windows\EthernetCameraClient.AssemblyInfoInputs.cache
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\obj\Debug\net10.0-windows\EthernetCameraClient.AssemblyInfo.cs
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\obj\Debug\net10.0-windows\EthernetCameraClient.csproj.CoreCompileInputs.cache
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\obj\Debug\net10.0-windows\EthernetCameraClient.dll
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\obj\Debug\net10.0-windows\refint\EthernetCameraClient.dll
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\obj\Debug\net10.0-windows\EthernetCameraClient.pdb
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\obj\Debug\net10.0-windows\EthernetCameraClient.genruntimeconfig.cache
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\obj\Debug\net10.0-windows\ref\EthernetCameraClient.dll
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\obj\Debug\net10.0-windows\EthernetCameraClient.MainForm.resources
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\obj\Debug\net10.0-windows\EthernetCameraClient.csproj.GenerateResource.cache
+C:\Users\onderpolatgumus\Documents\EthernetCamera\src\EthernetCameraClient\bin\Debug\net10.0-windows\EthernetCameraClient.exe

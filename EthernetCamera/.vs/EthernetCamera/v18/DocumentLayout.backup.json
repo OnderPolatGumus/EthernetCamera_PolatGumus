@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\onderpolatgumus\\Documents\\EthernetCamera\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD596860-D259-4836-B567-6DA45A554F13}|src\\EthernetCameraClient\\EthernetCameraClient.csproj|c:\\users\\onderpolatgumus\\documents\\ethernetcamera\\src\\ethernetcameraclient\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD596860-D259-4836-B567-6DA45A554F13}|src\\EthernetCameraClient\\EthernetCameraClient.csproj|solutionrelative:src\\ethernetcameraclient\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD596860-D259-4836-B567-6DA45A554F13}|src\\EthernetCameraClient\\EthernetCameraClient.csproj|c:\\users\\onderpolatgumus\\documents\\ethernetcamera\\src\\ethernetcameraclient\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD596860-D259-4836-B567-6DA45A554F13}|src\\EthernetCameraClient\\EthernetCameraClient.csproj|solutionrelative:src\\ethernetcameraclient\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD596860-D259-4836-B567-6DA45A554F13}|src\\EthernetCameraClient\\EthernetCameraClient.csproj|c:\\users\\onderpolatgumus\\documents\\ethernetcamera\\src\\ethernetcameraclient\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CD596860-D259-4836-B567-6DA45A554F13}|src\\EthernetCameraClient\\EthernetCameraClient.csproj|solutionrelative:src\\ethernetcameraclient\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD596860-D259-4836-B567-6DA45A554F13}|src\\EthernetCameraClient\\EthernetCameraClient.csproj|c:\\users\\onderpolatgumus\\documents\\ethernetcamera\\src\\ethernetcameraclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD596860-D259-4836-B567-6DA45A554F13}|src\\EthernetCameraClient\\EthernetCameraClient.csproj|solutionrelative:src\\ethernetcameraclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\onderpolatgumus\\Documents\\EthernetCamera\\src\\EthernetCameraClient\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "src\\EthernetCameraClient\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\onderpolatgumus\\Documents\\EthernetCamera\\src\\EthernetCameraClient\\MainForm.Designer.cs",
+              "RelativeToolTip": "src\\EthernetCameraClient\\MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T18:15:48.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\onderpolatgumus\\Documents\\EthernetCamera\\src\\EthernetCameraClient\\MainForm.cs",
+              "RelativeDocumentMoniker": "src\\EthernetCameraClient\\MainForm.cs",
+              "ToolTip": "C:\\Users\\onderpolatgumus\\Documents\\EthernetCamera\\src\\EthernetCameraClient\\MainForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "src\\EthernetCameraClient\\MainForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T18:00:26.695Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\onderpolatgumus\\Documents\\EthernetCamera\\src\\EthernetCameraClient\\MainForm.cs",
+              "RelativeDocumentMoniker": "src\\EthernetCameraClient\\MainForm.cs",
+              "ToolTip": "C:\\Users\\onderpolatgumus\\Documents\\EthernetCamera\\src\\EthernetCameraClient\\MainForm.cs",
+              "RelativeToolTip": "src\\EthernetCameraClient\\MainForm.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAAwK8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T18:00:22.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\onderpolatgumus\\Documents\\EthernetCamera\\src\\EthernetCameraClient\\Program.cs",
+              "RelativeDocumentMoniker": "src\\EthernetCameraClient\\Program.cs",
+              "ToolTip": "C:\\Users\\onderpolatgumus\\Documents\\EthernetCamera\\src\\EthernetCameraClient\\Program.cs",
+              "RelativeToolTip": "src\\EthernetCameraClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T17:51:44.21Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
